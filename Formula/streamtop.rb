@@ -3,8 +3,8 @@
 class Streamtop < Formula
   desc "HLS/DASH/IPTV stream diagnostics in the terminal"
   homepage "https://github.com/Jorji49/streamtop"
-  url "https://github.com/Jorji49/streamtop/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "5acb040d98fe50dba054d7c5f9f07062c13294099c2dc762679ebf3d71da9aea"
+  url "https://github.com/Jorji49/streamtop/archive/refs/tags/v1.9.0.tar.gz"
+  sha256 "95fc2f80a06c12140220ca08853ca427f72e78ba99b215be685710b82c000845"
   license "MIT"
   head "https://github.com/Jorji49/streamtop.git", branch: "main"
 
